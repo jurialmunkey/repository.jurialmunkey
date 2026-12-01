@@ -121,3 +121,7 @@
 	path = repo/resource.images.arctic.backgrounds.anime
 	url = https://github.com/jurialmunkey/resource.images.arctic.backgrounds.anime.git
 	branch = main
+[submodule "repo/resource.font.inter.unicode"]
+	path = repo/resource.font.inter.unicode
+	url = https://github.com/jurialmunkey/resource.font.inter.unicode.git
+	branch = main
