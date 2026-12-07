@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="script.skinvariables"
-version="2.3.15"
+version="2.3.16"
 name="Skin Variables"
 provider-name="jurialmunkey">
 <requires>
   <import addon="xbmc.python" version="3.0.0" />
-  <import addon="script.module.jurialmunkey" version="0.2.28" />
+  <import addon="script.module.jurialmunkey" version="0.2.39" />
   <import addon="script.module.infotagger" version="0.0.5" />
 </requires>
 <extension point="xbmc.python.script" library="script.py" />
@@ -26,6 +26,15 @@ provider-name="jurialmunkey">
   <disclaimer lang="fr_FR">Pour les skinners</disclaimer>
   <disclaimer lang="sv_SE">För de som bygger skal</disclaimer>
   <license>GPL-3.0-or-later</license>
+  <news>- Add get_first_position plugin list to find the absolute position of the first filtered container item
+- Add get_dummy_item plugin list for previewing video infolabels and stream details
+- Add plugin and core context menu items to multisearch results
+- Add slider ruler routes to draw and label player delay offsets
+- Add range_start and range_end properties to divisor stats items
+- Add run_script param to run a skin script after a helper completes
+- Publish selected category label as a skin settings window property
+- Fix crash at script exit from ListItems kept after their window closes
+- Free the multisearch window on close so each visit reuses the same window id</news>
   <assets>
     <icon>icon.png</icon>
     <fanart>fanart.jpg</fanart>
