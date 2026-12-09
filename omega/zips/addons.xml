@@ -265,7 +265,7 @@
         <disclaimer lang="en_GB">Data provided by SIMKL (https://simkl.com).</disclaimer>
         <license>GPL-3.0-or-later</license>
     </extension>
-</addon><addon id="script.module.tmdbhelper.sync.trakt" version="1.3.6" name="TMDbHelper Sync - Trakt" provider-name="jurialmunkey">
+</addon><addon id="script.module.tmdbhelper.sync.trakt" version="1.3.7" name="TMDbHelper Sync - Trakt" provider-name="jurialmunkey">
     <requires>
         <import addon="xbmc.python" version="3.0.1" />
         <import addon="script.module.jurialmunkey" version="0.2.35" />
@@ -301,7 +301,7 @@
             <fanart>resources/fanart.jpg</fanart>
         </assets>
     </extension>
-</addon><addon id="script.skinvariables" version="2.3.17" name="Skin Variables" provider-name="jurialmunkey">
+</addon><addon id="script.skinvariables" version="2.3.19" name="Skin Variables" provider-name="jurialmunkey">
 <requires>
   <import addon="xbmc.python" version="3.0.0" />
   <import addon="script.module.jurialmunkey" version="0.2.39" />
@@ -407,11 +407,11 @@
             <fanart>fanart.jpg</fanart>
         </assets>
     </extension>
-</addon><addon id="skin.arctic.fuse.3" name="Arctic Fuse 3" provider-name="jurialmunkey" version="3.7.1">
+</addon><addon id="skin.arctic.fuse.3" name="Arctic Fuse 3" provider-name="jurialmunkey" version="3.7.2">
     <requires>
         <import addon="xbmc.gui" version="5.17.0" />
 
-        <import addon="script.skinvariables" version="2.3.16" />
+        <import addon="script.skinvariables" version="2.3.19" />
         <import addon="script.texturemaker" version="0.2.9" />
         <import addon="plugin.video.themoviedb.helper" version="6.22.2" />
         <import addon="resource.images.weathericons.white" version="0.0.1" />
