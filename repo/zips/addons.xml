@@ -124,14 +124,14 @@
         <description lang="en_GB">68 illustrated Surrealist backgrounds covering 41 content types and 27 genres. All images are 1920 x 1080 JPEGs with centered figures and dark side space for blending.</description>
         <platform>all</platform>
     </extension>
-</addon><addon id="resource.images.arctic.splash" name="Arctic Splash" version="1.1.4" provider-name="jurialmunkey">
+</addon><addon id="resource.images.arctic.splash" name="Arctic Splash" version="1.2.0" provider-name="jurialmunkey">
     <requires>
         <import addon="kodi.resource" version="1.0.0" />
     </requires>
     <extension point="kodi.resource.images" compile="false" type="skinbackgrounds" />
     <extension point="xbmc.addon.metadata">
         <summary lang="en_GB">Three seasonal splash scenes for Arctic</summary>
-        <description lang="en_GB">Fuji, Japanese countryside and Tokyo street artwork with four seasons, hourly lighting, weather effects and native skin animation recipes. Shared lossless transparency masks and mixed WebP compression keep the complete resource below 100 MB. Requires a skin implementing the version 2 diffuse-mask contract.</description>
+        <description lang="en_GB">Fuji, Japanese countryside and Tokyo street artwork with four seasons, hourly lighting, weather effects and native skin animation recipes. Embedded alpha, cropped water bands, sky strips and mixed WebP compression keep the complete resource below 100 MB and each static layer to one GPU texture. Requires a skin implementing the version 2 contract with layer bounds (resource 1.2.0).</description>
         <platform>all</platform>
     </extension>
 </addon><addon id="resource.images.arctic.waves" name="Arctic Waves" version="0.0.2" provider-name="drinfernoo">
@@ -189,10 +189,10 @@
             <fanart>fanart.png</fanart>
         </assets>
     </extension>
-</addon><addon id="screensaver.arctic.splash" name="Arctic Splash" version="1.0.0" provider-name="jurialmunkey">
+</addon><addon id="screensaver.arctic.splash" name="Arctic Splash" version="1.1.0" provider-name="jurialmunkey">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
-        <import addon="resource.images.arctic.splash" version="1.1.0" />
+        <import addon="resource.images.arctic.splash" version="1.2.0" />
     </requires>
     <extension point="xbmc.ui.screensaver" library="default.py" />
     <extension point="xbmc.addon.metadata">
