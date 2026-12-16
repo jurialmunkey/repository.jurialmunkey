@@ -189,7 +189,7 @@
             <fanart>fanart.png</fanart>
         </assets>
     </extension>
-</addon><addon id="screensaver.arctic.splash" name="Arctic Splash" version="1.1.0" provider-name="jurialmunkey">
+</addon><addon id="screensaver.arctic.splash" name="Arctic Splash" version="1.1.1" provider-name="jurialmunkey">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="resource.images.arctic.splash" version="1.2.0" />
