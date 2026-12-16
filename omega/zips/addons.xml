@@ -169,7 +169,7 @@
     </assets>
   </extension>
 
-</addon><addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.40">
+</addon><addon id="script.module.jurialmunkey" name="jurialmunkey common" provider-name="jurialmunkey" version="0.2.41">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
     <import addon="script.module.requests" version="2.9.1" />
@@ -177,8 +177,8 @@
   </requires>
   <extension point="xbmc.python.module" library="resources/modules" />
   <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Common code for jurialmunkey add-ons</summary>
     <description lang="en_GB">Common code required by TMDbHelper and other related jurialmunkey add-ons</description>
-    <description lang="zh_CN">TMDb 助手及其他相关 jurialmunkey 插件所需的通用代码</description>
     <license>GPL-3.0-or-later</license>
     <news>- Give each thread its own SimpleCache connection and close it explicitly
 - Isolate cache state and repair empty databases
