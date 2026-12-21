@@ -1,42 +1,39 @@
 [submodule "repo/resource.images.arctic.waves"]
 	path = repo/resource.images.arctic.waves
 	url = https://github.com/drinfernoo/resource.images.arctic.waves
-[submodule "repo/screensaver.arctic.mirage"]
-	path = repo/screensaver.arctic.mirage
-	url = https://github.com/drinfernoo/screensaver.arctic.mirage
 [submodule "repo/resource.images.moviegenreicons.horizon"]
 	path = repo/resource.images.moviegenreicons.horizon
 	url = https://github.com/Swageroni/resource.images.moviegenreicons.horizon
-[submodule "omega/script.skinvariables"]
-	path = omega/script.skinvariables
+[submodule "repo/script.skinvariables"]
+	path = repo/script.skinvariables
 	url = https://github.com/jurialmunkey/script.skinvariables
 	branch = nexus
-[submodule "omega/script.texturemaker"]
-	path = omega/script.texturemaker
+[submodule "repo/script.texturemaker"]
+	path = repo/script.texturemaker
 	url = https://github.com/jurialmunkey/script.texturemaker
 	branch = main
-[submodule "omega/plugin.video.themoviedb.helper"]
-	path = omega/plugin.video.themoviedb.helper
+[submodule "repo/plugin.video.themoviedb.helper"]
+	path = repo/plugin.video.themoviedb.helper
 	url = https://github.com/jurialmunkey/plugin.video.themoviedb.helper
 	branch = nexus
-[submodule "omega/script.module.jurialmunkey"]
-	path = omega/script.module.jurialmunkey
+[submodule "repo/script.module.jurialmunkey"]
+	path = repo/script.module.jurialmunkey
 	url = https://github.com/jurialmunkey/script.module.jurialmunkey
 	branch = main
-[submodule "omega/script.module.infotagger"]
-	path = omega/script.module.infotagger
+[submodule "repo/script.module.infotagger"]
+	path = repo/script.module.infotagger
 	url = https://github.com/jurialmunkey/script.module.infotagger
 	branch = main
-[submodule "omega/script.wikipedia"]
-	path = omega/script.wikipedia
+[submodule "repo/script.wikipedia"]
+	path = repo/script.wikipedia
 	url = https://github.com/jurialmunkey/script.wikipedia
 	branch = main
-[submodule "omega/screensaver.arctic.mirage"]
-	path = omega/screensaver.arctic.mirage
+[submodule "repo/screensaver.arctic.mirage"]
+	path = repo/screensaver.arctic.mirage
 	url = https://github.com/jurialmunkey/screensaver.arctic.mirage
 	branch = master
-[submodule "omega/resource.font.robotcjksc"]
-	path = omega/resource.font.robotcjksc
+[submodule "repo/resource.font.robotcjksc"]
+	path = repo/resource.font.robotcjksc
 	url = https://github.com/jurialmunkey/resource.font.robotocjksc
 	branch = main
 [submodule "omega/skin.arctic.horizon.2"]
@@ -46,8 +43,8 @@
 [submodule "omega/skin.arctic.fuse.2"]
 	path = omega/skin.arctic.fuse.2
 	url = https://github.com/jurialmunkey/skin.arctic.fuse.2.git
-[submodule "omega/context.themoviedb.helper"]
-	path = omega/context.themoviedb.helper
+[submodule "repo/context.themoviedb.helper"]
+	path = repo/context.themoviedb.helper
 	url = https://github.com/jurialmunkey/context.themoviedb.helper.git
 [submodule "omega/skin.arctic.fuse.3"]
 	path = omega/skin.arctic.fuse.3
@@ -61,32 +58,32 @@
 	path = repo/screensaver.arctic.splash
 	url = https://github.com/jurialmunkey/screensaver.arctic.splash
 	branch = main
-[submodule "omega/script.module.tmdbhelper.sync.mdblist"]
-	path = omega/script.module.tmdbhelper.sync.mdblist
+[submodule "repo/script.module.tmdbhelper.sync.mdblist"]
+	path = repo/script.module.tmdbhelper.sync.mdblist
 	url = https://github.com/jurialmunkey/script.module.tmdbhelper.sync.mdblist.git
 	branch = main
-[submodule "omega/script.module.tmdbhelper.sync.trakt"]
-	path = omega/script.module.tmdbhelper.sync.trakt
+[submodule "repo/script.module.tmdbhelper.sync.trakt"]
+	path = repo/script.module.tmdbhelper.sync.trakt
 	url = https://github.com/jurialmunkey/script.module.tmdbhelper.sync.trakt.git
 	branch = main
-[submodule "omega/script.module.tmdbhelper.sync.kodi"]
-	path = omega/script.module.tmdbhelper.sync.kodi
+[submodule "repo/script.module.tmdbhelper.sync.kodi"]
+	path = repo/script.module.tmdbhelper.sync.kodi
 	url = https://github.com/jurialmunkey/script.module.tmdbhelper.sync.kodi.git
 	branch = main
-[submodule "omega/script.module.tmdbhelper.sync.tvdb"]
-	path = omega/script.module.tmdbhelper.sync.tvdb
+[submodule "repo/script.module.tmdbhelper.sync.tvdb"]
+	path = repo/script.module.tmdbhelper.sync.tvdb
 	url = https://github.com/jurialmunkey/script.module.tmdbhelper.sync.tvdb.git
 	branch = main
-[submodule "omega/script.module.tmdbhelper.sync.gemini"]
-	path = omega/script.module.tmdbhelper.sync.gemini
+[submodule "repo/script.module.tmdbhelper.sync.gemini"]
+	path = repo/script.module.tmdbhelper.sync.gemini
 	url = https://github.com/jurialmunkey/script.module.tmdbhelper.sync.gemini.git
 	branch = main
-[submodule "omega/script.module.tmdbhelper.sync.simkl"]
-	path = omega/script.module.tmdbhelper.sync.simkl
+[submodule "repo/script.module.tmdbhelper.sync.simkl"]
+	path = repo/script.module.tmdbhelper.sync.simkl
 	url = https://github.com/jurialmunkey/script.module.tmdbhelper.sync.simkl.git
 	branch = main
-[submodule "omega/script.module.tmdbhelper.sync.floppy"]
-	path = omega/script.module.tmdbhelper.sync.floppy
+[submodule "repo/script.module.tmdbhelper.sync.floppy"]
+	path = repo/script.module.tmdbhelper.sync.floppy
 	url = https://github.com/jurialmunkey/script.module.tmdbhelper.sync.floppy.git
 	branch = main
 [submodule "piers/skin.arctic.fuse.3"]
