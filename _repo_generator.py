@@ -8,6 +8,8 @@ import os
 import shutil
 import hashlib
 import zipfile
+from configparser import RawConfigParser
+from pathlib import Path
 from xml.etree import ElementTree
 
 SCRIPT_VERSION = 2
@@ -71,6 +73,31 @@ def convert_bytes(num):
         num /= 1024.0
 
 
+def find_release_addons(releases):
+    """Only infer moves when all configured submodules have manifests."""
+    modules = RawConfigParser()
+    if not modules.read(".gitmodules", encoding="utf-8"):
+        return {}
+    for section in modules.sections():
+        folder = Path(modules.get(section, "path"))
+        if folder.parts[0] in releases and not (folder / "addon.xml").is_file():
+            print(f"Skipping listing cleanup: missing {folder}/addon.xml")
+            return {}
+
+    addons = {}
+    for release in releases:
+        try:
+            addons[release] = {
+                ElementTree.parse(path).getroot().attrib["id"]
+                for path in Path(release).glob("*/addon.xml")
+                if path.parent.name != "zips" and not path.parent.name.startswith(".")
+            }
+        except (OSError, ElementTree.ParseError, KeyError) as error:
+            print(f"Skipping listing cleanup: {error}")
+            return {}
+    return addons
+
+
 class Generator:
     """
     Generates a new addons.xml file from each addons addon.xml file
@@ -78,8 +105,9 @@ class Generator:
     the checked-out repo.
     """
 
-    def __init__(self, release):
+    def __init__(self, release, moved_ids=()):
         self.release_path = release
+        self.moved_ids = moved_ids
         self.zips_path = os.path.join(self.release_path, "zips")
         addons_xml_path = os.path.join(self.zips_path, "addons.xml")
         md5_path = os.path.join(self.zips_path, "addons.xml.md5")
@@ -262,9 +290,14 @@ class Generator:
             except Exception as e:
                 print(
                     "Excluding {}: {}".format(
-                        color_text(id, 'yellow'), color_text(e, 'red')
+                        color_text(addon, 'yellow'), color_text(e, 'red')
                     )
                 )
+
+        for entry in addons_root.findall("addon"):
+            if entry.get("id") in self.moved_ids:
+                addons_root.remove(entry)
+                changed = True
 
         if changed:
             addons_root[:] = sorted(addons_root, key=lambda addon: addon.get('id'))
@@ -313,6 +346,9 @@ class Generator:
             )
 
 if __name__ == "__main__":
-    for release in [r for r in KODI_VERSIONS if os.path.exists(r)]:
+    releases = [r for r in KODI_VERSIONS if os.path.isdir(r)]
+    addons = find_release_addons(releases)
+    all_ids = set().union(*addons.values())
+    for release in releases:
         print(release)
-        Generator(release)
+        Generator(release, all_ids - addons.get(release, set()))
